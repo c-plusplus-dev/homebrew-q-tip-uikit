@@ -82,6 +82,10 @@ void Panel::clear() {
     ++_zVersion;
 }
 
+const std::vector<std::unique_ptr<UIObject>>& Panel::children() const {
+    return _objects;
+}
+
 QTip::Point Panel::minimumSize() const {
     if (_objects.empty())
         return {0, 0};
