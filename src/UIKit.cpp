@@ -22,11 +22,7 @@ std::string_view UIKitMod::name() const {
 }
 
 void UIKitMod::init() {
-    [[maybe_unused]] const bool
-        _moddable_variable_registration_0 = [] {
-            QTip::Window::extendVariable<UICONTEXT>("context");
-            return true;
-    }();
+    MODDABLE_VARIABLE_LOCAL(QTip::Window, UICONTEXT, "context")
 }
 
 void UIKitMod::shutdown() {

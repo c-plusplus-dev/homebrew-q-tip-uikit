@@ -216,4 +216,7 @@ namespace Detail {
         return endAngle;
     }
 
+     QTip::Font defaultFont() {
+         return QTip::Font{defaultFontPath(), 16};
+     }
 }
